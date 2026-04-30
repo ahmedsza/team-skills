@@ -1,0 +1,9 @@
+name: team-skills
+version: 1.0.0
+description: Skills and agents for our team's review workflow
+author: Ahmed Salijee
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts: {}
